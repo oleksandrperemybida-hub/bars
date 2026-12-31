@@ -13,7 +13,7 @@ const CONFIG = {
   petPhrases: ["🙄", "😵‍💫", "😛", "😊"],
   leebitPhrases: ["угадай", "шо будет", "на подарок"],
   catOwlPhrases: ["бебебе", "мандарины мои где", "йоу"],
-  brand: "katialox",
+  brand: "katia",
   soundLabel: "Звук",
   replayLabel: "повторить сборку",
   closeLabel: "закрыть открытку",
